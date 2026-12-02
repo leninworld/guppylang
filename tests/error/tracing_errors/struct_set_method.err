@@ -1,6 +1,0 @@
-Traceback (most recent call last):
-  File "$FILE", line 19, in <module>
-    test.compile()
-  File "$FILE", line 16, in test
-    s.foo = 0
-AttributeError: Expression of struct type `S` has no attribute `foo`

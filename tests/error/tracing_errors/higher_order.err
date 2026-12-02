@@ -1,6 +1,0 @@
-Traceback (most recent call last):
-  File "$FILE", line 10, in <module>
-    test.compile()
-  File "$FILE", line 7, in test
-    return f()
-guppylang_internals.error.GuppyComptimeError: Unsupported: Higher-order comptime functions are not supported
